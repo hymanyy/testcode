@@ -74,6 +74,12 @@ testcode/
 - `make debug` - 调试模式编译
 - `make release` - 发布模式编译
 
+## 新功能测试
+
+- 添加了数据处理模块 (new_feature.c)
+- 包含排序、格式化等功能
+- 用于测试 OpenClaw 自动代码审查
+
 ## License
 
 MIT
