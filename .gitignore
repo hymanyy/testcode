@@ -1,0 +1,7 @@
+# Git 忽略
+ .env
+*.log
+.env.local
+node_modules/
+coverage/
+.DS_Store
